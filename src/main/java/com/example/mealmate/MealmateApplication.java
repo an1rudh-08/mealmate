@@ -8,6 +8,8 @@ public class MealmateApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(MealmateApplication.class, args);
+
+
 		
 	}
 
