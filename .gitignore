@@ -31,4 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Agent / Skills ###
 skills/
+
+### Environment files ###
+.env
+.env.*
+!.env.example
